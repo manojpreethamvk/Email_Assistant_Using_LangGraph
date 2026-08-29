@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.log
+.ipynb_checkpoints/
+data/agent_memory.db
+token.json
+credentials.json
